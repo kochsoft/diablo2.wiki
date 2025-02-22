@@ -43,8 +43,8 @@ modifications of target bit sites in <code>horazons_folly.py</code> to generaliz
 to other save-game versions.
 </p><p>
 While there are, in the more clandestine Horazon's section, facilities that will
-provide a Horadric cube and even create any rune or gem you could wish for, and
-also provide a Horadric Cube if needed, creation powers do not extend beyond that.
+provide a Horadric cube and even create any rune or gem you could wish for,
+creation powers do not extend beyond that.
 So after creating that set of 'Jah Ith Ber' runes you will still have to find a
 suitable armor to go with them yourself.
 </p>
