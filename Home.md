@@ -195,8 +195,8 @@ godmode, need to be sited in the selected backup directory to be found and used.
 <li>Seeing that Breath of the Dying has a Zod rune, rendering the item indestructible, click '<b>toggle ethereal</b>' if it isn't ethereal already.</li>
 <li>Into the '<b>Runic Cube</b>' textbox enter the required rune names: <b>vex,hel,el,eld,zod,eth</b> and click the button.</li>
 <li><b>Commit all these changes by clicking the potion of life</b> at the bottom of the tab.</li>
-<li>Reenter the game. In the Horadric Cube find the 6-socketed ethereal elite weapon, and the necessary runes -- if there is not enough space,
-look in stash and backpack. Put the runes into the sockets. Be sure to put them into the right order so they will reach their full potential.</li>
+<li>Reenter the game. In the Horadric Cube, find the 6-socketed ethereal elite weapon, and the necessary runes -- if there is not enough space,
+look in stash and backpack. Put the runes into the sockets. Be sure to put them into the right order.</li>
 </ul>
 
 <h2>Some Comments on Diablo II save-game Files.</h2>
