@@ -174,13 +174,15 @@ godmode, need to be sited in the selected backup directory to be found and used.
 <h2>Example: Using Horazon's Folly to create the Breath of the Dying Runeword</h2>
 
 <p>
-There is nothing the right potion can't cure. <i>Lysander</i>
+"There is nothing the right potion can't cure."<br />
+<i>Lysander</i>
 </p>
 
 <figure>
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/breath_of_the_dying_ethereal.png" alt="War Pike 'Breath of the Dying'." class="center_img"><br />
   <figcaption><b>Fig.7</b> - Starting out as a regular pike with a weak magical property, Horazon's Workshop turned it into a mighty weapon.</figcaption>
 </figure>
+<br /><br />
 
 <ul>
 <li>Go to Gheed and buy an adequate base item, like a War Axe or a Pike.</li>
