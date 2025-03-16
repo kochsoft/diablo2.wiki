@@ -105,7 +105,7 @@ The project mainly comprises
 </figure>
 <figure>
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/charm_breath.png" alt="Charonson turns a runeword item into a small charm" class="center_img"><br />
-  <figcaption><b>Fig.6</b> - Charonson turned a runeword weapon (Breath of the Dying) into a small charm. While the direct rune powers are lost, the runeword magic is captured.
+  <figcaption><b>Fig.6</b> - Charonson turned a runeword weapon <b>(Breath of the Dying)</b> into a small charm. While the direct rune powers are lost, the runeword magic is captured.
   And this is quite powerful in this case. What is more: Level requirements are removed. Since there is no Zod rune any longer, characters of level less than 69 can use the charm.</figcaption>
 </figure>
 
