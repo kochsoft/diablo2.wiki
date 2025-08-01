@@ -425,7 +425,7 @@ Experiment! Modify bit by bit. The worst that can happen, is that the game won't
 
 <figure>
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/small_charm_teleport_5.png" alt="Oskill Teleport +5 on a small charm." class="center_img"><br />
-  <figcaption><b>Fig.13</b> - Neatly tucked away into the backpack, this will allow anyone to fly. Provided level 22 has been reached and there is a minimum of mana.</figcaption>
+  <figcaption><b>Fig.13</b> - Neatly tucked away into the backpack, this will allow anyone to fly. Provided level 24 has been reached and there is a minimum of mana.</figcaption>
 </figure>
 
 <h3>Putting an Army onto a Small Charm.</h3>
@@ -455,7 +455,7 @@ Putting it all together, each with the prefix, 100001100, leads to:
 <code>
 binary =  '100001100101001000001010100001100011011000101000100001100101000100001010100001100111100100001010100001100011000100010100100001100000010100010100100001100111110100101000100001100110100100010100100001100000001000010100'
 
-bin2bts(binary, '/home/kochmn/small_charm_summoners_delight.cube')
+bin2bts(binary, 'small_charm_summoners_delight.cube')
 
 b'JM\x10\x00\x80\x00e\x00\x008\xd6\x16\x03\x02f\xd0\r\xb51\r\x00\x00@\x98\x12T\x18\x1bE\x98"T\x98\'T\x18#J\x18(J\x98/E\x98%J\x18\x10\xca\x7f'
 </code>
@@ -466,6 +466,6 @@ b'JM\x10\x00\x80\x00e\x00\x008\xd6\x16\x03\x02f\xd0\r\xb51\r\x00\x00@\x98\x12T\x
 </figure>
 <br /><br />
 <figure>
-  <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/paladin_army.png" alt="Paladin Army." class="center_img"><br />
+  <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/paladin_army.png" alt="The dreaded Halloween Party Paladin." class="center_img"><br />
   <figcaption><b>Fig.15</b> - The Dead have returned to aid the cause of Heaven.</figcaption>
 </figure>
