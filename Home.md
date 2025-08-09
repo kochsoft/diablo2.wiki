@@ -226,7 +226,7 @@ It is true, that these attributes are encoded in 21 bits. However, they are regu
 encoded forward. Their being hard to decipher stems from the fact, that they encode
 a rudimentary floating point schema: The least significant (little endian!) 8 bits
 encode "64" for "1/4", "128" for "2/4", and "192" for "3/4"
-<i>(i.e., 2<sup>-2</sup>, 2<sup>-1</sup>, and 2<sup>-2</sup>+2<sup>-1</sup>, if you prefer
+<i>(i.e., "2<sup>-2</sup>", "2<sup>-1</sup>", and "2<sup>-2</sup>+2<sup>-1</sup>", if you prefer
 reading the whole 21 bit number as one large little endian binary with a decimal point behind the 8<sup>th</sup> digit)</i>.
 The powers that be at Blizzard North, in their infinite wisdom, decided, that balancing of some
 characters like the Amazon, or, most notably, the Assassin requires quarter points.
