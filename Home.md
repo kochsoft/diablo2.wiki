@@ -227,7 +227,7 @@ encoded forward. Their being hard to decipher stems from the fact, that they enc
 a rudimentary floating point schema: The least significant (little endian!) 8 bits
 encode "64" for "1/4", "128" for "2/4", and "192" for "3/4"
 <i>(i.e., "2<sup>-2</sup>", "2<sup>-1</sup>", and "2<sup>-2</sup>+2<sup>-1</sup>", if you prefer
-reading the whole 21 bit number as one large little endian binary with a decimal point behind the 8<sup>th</sup> digit)</i>.
+reading the whole 21 bit number as one large little endian binary float with a decimal point behind the 8<sup>th</sup> digit)</i>.
 The powers that be at Blizzard North, in their infinite wisdom, decided, that balancing of some
 characters like the Amazon, or, most notably, the Assassin requires quarter points.
 See, e.g., <a href="https://diablo.fandom.com/wiki/Assassin#Attributes">here, at diablo.fandom</a>.
