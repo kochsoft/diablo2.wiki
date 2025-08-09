@@ -477,5 +477,5 @@ function. Try the codes 'tel', 'sdt', or 'bod'.
 <br /><br />
 <figure>
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/paladin_army.png" alt="The dreaded Halloween Party Paladin." class="center_img"><br />
-  <figcaption><b>Fig.15</b> - The Dead have returned to aid the cause of Heaven.</figcaption>
+  <figcaption><b>Fig.15</b> - The dreaded Halloween Party Paladin.</figcaption>
 </figure>
