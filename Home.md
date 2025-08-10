@@ -486,8 +486,9 @@ function. Try the codes 'tel', 'sdt', 'bod', or 'inf'.
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/paladin_army.png" alt="The dreaded Halloween Party Paladin." class="center_img"><br />
   <figcaption><b>Fig.15</b> - The dreaded Halloween Party Paladin.</figcaption>
 </figure>
-<p>As a final example consider the runeword 'Infinity' on a jewel. Only one modification seemed necessary: On a jewel using charged
-skills does not seem to work. Hence here an autocast probability upon being hit is used.</p>
+<br />
+<p>As a final example consider the runeword 'Infinity' on a jewel. One modification seemed necessary though: On a jewel, using charged
+skills does not seem to work. Hence, here an autocast probability upon being hit is being used.</p>
 <figure>
   <img src="https://github.com/kochsoft/diablo2/blob/main/wiki/infinity_stone.png" alt="Infinity Stone." class="center_img"><br />
   <figcaption><b>Fig.16</b> - There is an Infinity Stone in Sanctuary.</figcaption>
