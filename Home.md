@@ -1,4 +1,3 @@
-/.py
 <h1>Horadric Exchange -- a v1.10-v1.14d Diablo II inter-Character Item Swapper and Save Game Editor</h1>
 
 <figure>
