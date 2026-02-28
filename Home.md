@@ -437,7 +437,7 @@ b'JM\x10\x00\x80\x00e\x00\x008\xd6\x16\x03\x02f\xd0\r\xb51\r\x00\x00@\x18\x1b\xc
 <p>
 Experiment! Modify bit by bit. The worst that can happen, is that the game won't start due to corrupt inventory data.
 You can even replace the corrupt item with your next attempt, using Horazon's Folly.
-For what it is worth, <a href="https://github.com/kochsoft/diablo2/blob/main/doc/general_science/mods.tsv">this file</a>
+For what it is worth, <a href="https://github.com/kochsoft/diablo2/blob/main/src/mods.tsv">this file</a>
 already includes a couple of bit sequences that seem valid.
 </p>
 
